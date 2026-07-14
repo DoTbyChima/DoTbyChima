@@ -25,7 +25,7 @@ I don't just want to look at charts; I want to build the pipelines that feed the
 - 🐦 **Twitter (X):** [@DoTbyChima](https://x.com/DoTbyChima)
 - 💬 **Reddit:** [u/DoTbyChima](https://reddit.com/user/DoTbyChima)
 
-> *"The goal isn't just to analyze the data—it's to automate the things."* ⚙️
+*The goal isn't just to analyze the data, it's to automate the things.* ⚙️
 
 <!--
 **DoTbyChima/DoTbyChima** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
